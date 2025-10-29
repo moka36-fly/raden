@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天平文化の輝き - 螺鈿の美</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Shippori+Mincho:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #1a1a1a; /* より深い黒に近い背景色 */
+            color: #e0e0e0;
+        }
+        h1, h2, h3 {
+            font-family: 'Shippori Mincho', serif;
+        }
+        .hero-section {
+            background-image: url('https://placehold.co/1200x800/000000/FFFFFF?text=%E8%9E%BA%E9%91%A3%E7%B4%AB%E6%AA%80%E4%BA%94%E5%BC%A6%E7%90%B5%E7%90%B6');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .gold-text {
+            color: #d4af37; /* 金色 */
+        }
+        .section-bg {
+            background-color: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(5px);
+        }
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(212, 175, 55, 0.2), 0 10px 10px -5px rgba(212, 175, 55, 0.1), 0 0 20px rgba(212, 175, 55, 0.4);
+        }
+        /* Scroll Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- ヘッダー -->
+    <header class="bg-black bg-opacity-70 backdrop-blur-md sticky top-0 z-50 shadow-lg shadow-yellow-400/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl md:text-3xl font-bold gold-text">天平の輝き</h1>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#raden" class="hover:gold-text transition duration-300">螺鈿とは</a>
+                <a href="#treasures" class="hover:gold-text transition duration-300">代表的な工芸品</a>
+                <a href="#culture" class="hover:gold-text transition duration-300">天平文化</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- モバイルメニュー -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#raden" class="block py-2 hover:gold-text transition duration-300">螺鈿とは</a>
+            <a href="#treasures" class="block py-2 hover:gold-text transition duration-300">代表的な工芸品</a>
+            <a href="#culture" class="block py-2 hover:gold-text transition duration-300">天平文化</a>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section class="hero-section h-screen flex items-center justify-center text-center">
+        <div class="bg-black bg-opacity-60 p-8 rounded-lg">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight shadow-lg">時を超えて輝く、<br><span class="gold-text">天平の螺鈿芸術</span></h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-300 max-w-2xl mx-auto">正倉院に眠る至宝。国際色豊かな文化が生んだ、光の工芸の魅力に迫る。</p>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 py-20">
+
+        <!-- 螺鈿とは -->
+        <section id="raden" class="mb-28 scroll-mt-20 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold gold-text">螺鈿 - 光を宿す貝の芸術</h2>
+                <p class="mt-4 text-lg text-gray-400">貝殻の虹色の輝きを漆黒に嵌め込む、繊細優美な装飾技法</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://i.postimg.cc/1tD2W1S8/IMG-6218.jpg" alt="螺鈿細工の拡大図" class="rounded-lg shadow-2xl w-full">
+                </div>
+                <div class="md:w-1/2">
+                    <p class="text-base leading-relaxed mb-4">
+                        螺鈿（らでん）は、主に夜光貝やアワビの貝殻の内側にある虹色光沢の部分を、様々な形に切り出して漆地や木地にはめ込む装飾技法です。
+                    </p>
+                    <p class="text-base leading-relaxed mb-4">
+                        貝片の厚さや切り出し方、はめ込み方によって、光の反射や色合いが微妙に変化し、見る角度によって異なる表情を見せます。この幻想的な輝きが螺鈿の最大の魅力です。
+                    </p>
+                    <p class="text-base leading-relaxed">
+                        天平時代の螺鈿は、唐（中国）から伝わった最新の技術であり、当時の国際性と技術力の高さを象徴しています。正倉院には、この技法を駆使した数多くの宝物が保存されています。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 代表的な工芸品 -->
+        <section id="treasures" class="mb-28 scroll-mt-20 reveal">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold gold-text">正倉院が誇る螺鈿の至宝</h2>
+                <p class="mt-4 text-lg text-gray-400">天平びとが愛した、きらびやかな工芸品たち</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                <!-- 螺鈿紫檀五弦琵琶 -->
+                <div class="card bg-gray-800 rounded-lg overflow-hidden shadow-lg border border-gray-700">
+                    <img src="https://i.postimg.cc/g0sGghK9/IMG-6215.jpg" alt="螺鈿紫檀五弦琵琶" class="w-full h-64 object-contain bg-black">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 gold-text">螺鈿紫檀五弦琵琶<br>(らでんしたんのごげんびわ)</h3>
+                        <!-- 詳細情報 -->
+                        <div class="mb-5 space-y-1 text-sm text-gray-400">
+                            <p><strong class="font-semibold gold-text">時　代:</strong> 8世紀 (天平時代)</p>
+                            <p><strong class="font-semibold gold-text">所　蔵:</strong> 正倉院宝物 (宮内庁)</p>
+                            <p><strong class="font-semibold gold-text">技　法:</strong> 螺鈿、木画、玳瑁</p>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">
+                            世界に唯一現存する五弦の琵琶。紫檀の木地に、夜光貝を用いた螺鈿でラクダに乗って琵琶を奏でる人物が描かれています。このラクダの意匠は、当時の国際交流の象徴です。シルクロードを経て西域から唐へ、そして日本へと文化が伝わってきた様子を物語っており、異国情緒あふれる天平文化の特色をよく表しています。裏面の華麗な宝相華文様も見どころで、正倉院宝物の代表格として知られています。
+                        </p>
+                        <!-- 推しポイント -->
+                        <div class="mt-6 pt-4 border-t border-yellow-700 border-opacity-30">
+                            <h4 class="font-semibold gold-text text-lg mb-2">ラクダくんの推しポイント！</h4>
+                            <ul class="list-disc list-inside text-gray-300 space-y-1">
+                                <li>世界にたった一つしか残ってない<strong class="gold-text">「五弦」</strong>の琵琶だよ！</li>
+                                <li>ラクダが奏でる音楽...<strong class="gold-text">シルクロードのロマン</strong>を感じるよね！</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 平螺鈿背八角鏡 -->
+                <div class="card bg-gray-800 rounded-lg overflow-hidden shadow-lg border border-gray-700">
+                    <img src="https://i.postimg.cc/Gpw4WvY9/IMG-6214.jpg" alt="平螺鈿背八角鏡" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-3 gold-text">平螺鈿背八角鏡<br>(へいらでんはいのはっかくきょう)</h3>
+                        <!-- 詳細情報 -->
+                        <div class="mb-5 space-y-1 text-sm text-gray-400">
+                            <p><strong class="font-semibold gold-text">時　代:</strong> 8世紀 (天平時代)</p>
+                            <p><strong class="font-semibold gold-text">所　蔵:</strong> 正倉院宝物 (宮内庁)</p>
+                            <p><strong class="font-semibold gold-text">技　法:</strong> 螺鈿、琥珀、玳瑁</p>
+                        </div>
+                        <p class="text-gray-300 leading-relaxed">
+                            鏡の裏面（背）に、螺鈿と琥珀、玳瑁（たいまい）を組み合わせた豪華な装飾が施された八角形の鏡。花や鳥が生き生きと表現されており、天平工芸の技術の粋を集めた逸品です。
+                        </p>
+                        <!-- 推しポイント -->
+                        <div class="mt-6 pt-4 border-t border-yellow-700 border-opacity-30">
+                            <h4 class="font-semibold gold-text text-lg mb-2">ラクダくんの推しポイント！</h4>
+                            <ul class="list-disc list-inside text-gray-300 space-y-1">
+                                <li>貝殻だけじゃなくて、<strong class="gold-text">琥珀（コハク）</strong>も使った超豪華仕様！</li>
+                                <li>お花や鳥のデザインが、まるで<strong class="gold-text">天平時代の宝石箱</strong>みたいなんだ！</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 天平文化 -->
+        <section id="culture" class="scroll-mt-20 reveal">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold gold-text">国際色豊かな天平文化</h2>
+                <p class="mt-4 text-lg text-gray-400">シルクロードの終着点、奈良の都で花開いた芸術</p>
+            </div>
+            <div class="max-w-4xl mx-auto bg-gray-800 p-8 rounded-lg shadow-xl border border-gray-700">
+                <p class="text-base leading-relaxed mb-4">
+                    天平文化は、8世紀の奈良時代、聖武天皇の治世を中心に栄えた貴族文化です。この時代、日本は遣唐使などを通じて大陸の文化を積極的に取り入れ、国際色豊かな文化を育みました。
+                </p>
+                <p class="text-base leading-relaxed mb-4">
+                    その影響は工芸品にも色濃く反映されており、ペルシャやインドに起源を持つ文様や意匠が、日本の伝統技術と融合しました。螺鈿細工もその一つで、遠くシルクロードを経て伝わった美意識が、日本の職人の手によって新たな芸術として昇華されたのです。
+                </p>
+                <p class="text-base leading-relaxed">
+                    正倉院の宝物は、単なる美術品ではなく、当時の活発な国際交流と、それを受け入れ発展させた天平びとの精神を今に伝える、貴重な歴史の証人と言えるでしょう。
+                </p>
+            </div>
+        </section>
+
+        <!-- ラクダの豆知識コーナー -->
+        <section id="fun-fact" class="mt-28 scroll-mt-20 reveal">
+            <div class="max-w-4xl mx-auto">
+                 <h2 class="text-3xl font-bold gold-text text-center mb-12" style="font-family: 'Shippori Mincho', serif;">旅するラクダの豆知識</h2>
+                 <div class="bg-yellow-900 bg-opacity-20 border border-yellow-700 rounded-xl p-8 flex flex-col sm:flex-row items-center gap-8 backdrop-blur-sm">
+                    <img src="https://i.postimg.cc/0NVbbFFf/IMG-6219.jpg" alt="豆知識を語るラクダ" class="w-32 h-32 rounded-full flex-shrink-0 object-cover border-4 border-white shadow-lg">
+                    <div class="text-gray-200 text-center sm:text-left">
+                        <p class="font-bold text-xl mb-3 gold-text">やあ、旅人よ。わしは琵琶に描かれたラクダじゃ。</p>
+                        <p class="mb-2 leading-relaxed">
+                            遥か西の国から、シルクロードを越えてこの国にやって来たんじゃよ。
+                        </p>
+                        <p class="mb-2 leading-relaxed">
+                            わしが描かれておるこの<strong class="gold-text">『螺鈿紫檀五弦琵琶』</strong>は、世界に一つしか現存しない大変貴重な宝物。わしらが旅した遥かな道のりと、大陸の音楽を想像してみておくれ。
+                        </s class="gold-text">
+                        <p class="mt-3">壮大な旅の物語が、この琵琶には詰まっておるんじゃよ。</p>
+                    </div>
+                 </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-black mt-20">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-400">
+            <p>&copy; 2025 天平文化の輝き. All Rights Reserved.</p>
+            <p class="text-sm mt-2">このサイトは天平文化の魅力を紹介する目的で作成されました。</p>
+        </div>
+    </footer>
+
+    <script>
+        // モバイルメニューのトグル
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // スムーススクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                // モバイルメニューが開いていれば閉じる
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Scroll-reveal animation
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    observer.unobserve(entry.target); // Stop observing once revealed
+                }
+            });
+        }, {
+            root: null,
+            threshold: 0.15,
+        });
+        revealElements.forEach(elem => {
+            revealObserver.observe(elem);
+        });
+    </script>
+</body>
+</html>
+
